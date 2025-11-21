@@ -1,6 +1,8 @@
 # 심리상담 서비스
+<img width="1470" height="771" alt="스크린샷 2025-11-21 오전 10 14 01" src="https://github.com/user-attachments/assets/5cd8e044-f1f2-4494-9182-a76e2b63afe0" />
 
 AI 기반의 한 페이지 심리상담 채팅 서비스입니다.
+Claude Code 바이브 코딩으로 구현했습니다.
 
 ## 주요 기능
 
